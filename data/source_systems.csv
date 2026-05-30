@@ -1,0 +1,9 @@
+source_system,description,owner,critical_keys
+commerce_checkout,Checkout and order capture,Commerce Product,"checkout_id, order_id, member_id"
+billing_subscription,Subscription billing and payment state,Finance Systems,"subscription_id, invoice_id, payment_status"
+netsuite_finance,"Revenue recognition, refunds, and close",Finance Systems,"journal_id, refund_id, item_id"
+salesforce_crm,"Cases, entitlements, and account records",Support Systems,"case_id, account_id, entitlement_id"
+oms_fulfillment,"Order routing, pick status, shipment promises",Fulfillment Ops,"order_id, warehouse_id, carrier_id"
+carrier_events,Carrier scans and delivery milestones,Logistics Vendor Mgmt,"tracking_id, scan_code, delivery_date"
+amplitude_events,Product funnel and member behavior telemetry,Product Analytics,"event_name, member_id, device_id"
+sigma_marts,Curated reporting and operating marts,Product Analytics,"metric_id, process_id, report_date"

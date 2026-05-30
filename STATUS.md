@@ -1,7 +1,5 @@
 # Status
 
-- Project: Wearable Business Systems Process Intelligence Lab
-- GitHub: https://github.com/Saurav-Kanegaonkar/Wearable-Business-Systems-Process-Intelligence-Lab
-- Status: complete
-- Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow.
+- Safe to link as a product manager, business systems, and process intelligence portfolio artifact after changes are pushed.
+- README uses company-domain language and avoids the target company name.

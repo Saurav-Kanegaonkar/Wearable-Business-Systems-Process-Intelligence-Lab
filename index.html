@@ -3,27 +3,134 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wearable Business Systems Process Intelligence Lab</title>
+  <title>Wearable Subscription Business Systems Roadmap Lab</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body class="ai-discovery" style="--accent:#7c3aed;--bg:#f7f2ff">
-  <main class="ai-shell">
-    <header class="ai-hero">
-      <p>AI product discovery studio</p>
-      <h1>Wearable Business Systems Process Intelligence Lab</h1>
-      <span>Blends interview evidence, community feedback, product telemetry, competitive research, and prompt-test notes into PRD-ready choices.</span>
-    </header>
-    <section class="prd-grid">
-      <article class="memo"><b>01</b><h2>User Pull</h2><p>Power users want faster ideation, but community threads show low tolerance for black-box creative controls.</p></article>
-      <article class="memo"><b>02</b><h2>Edge Cases</h2><p>Prompt ambiguity, asset ownership, and revision memory are the highest-risk requirements before launch.</p></article>
-      <article class="memo"><b>03</b><h2>Roadmap Bet</h2><p>Ship a narrow feedback loop around saved prompts before expanding into a broader creative workflow suite.</p></article>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Business systems product artifact</p>
+      <h1>Wearable Subscription Roadmap Lab</h1>
+    </div>
+    <nav aria-label="Artifact sections">
+      <a href="#cockpit">Cockpit</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#prd">PRD</a>
+      <a href="#controls">Controls</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="summary-grid" id="cockpit" aria-label="Operating summary">
+      <article class="summary-card accent">
+        <span>Top initiative</span>
+        <strong id="top-initiative">Loading</strong>
+      </article>
+      <article class="summary-card">
+        <span>Now tier</span>
+        <strong id="now-tier">0</strong>
+      </article>
+      <article class="summary-card">
+        <span>Manual hours</span>
+        <strong id="manual-hours">0</strong>
+      </article>
+      <article class="summary-card">
+        <span>Data confidence</span>
+        <strong id="data-confidence">0%</strong>
+      </article>
     </section>
-    <section class="experiment-wall">
-      <h2>Launch Readout</h2>
-      <div><span>Activation lift</span><strong>+20%</strong></div>
-      <div><span>Escalation risk</span><strong>-21%</strong></div>
-      <div><span>Research hours</span><strong>-18</strong></div>
+
+    <section class="workspace">
+      <aside class="panel process-panel">
+        <div class="section-heading">
+          <p>Process health</p>
+          <h2>Operating Cockpit</h2>
+        </div>
+        <div id="process-list" class="process-list" aria-live="polite"></div>
+      </aside>
+
+      <section class="panel detail-panel" aria-label="Selected process detail">
+        <div class="detail-header">
+          <div>
+            <p id="detail-domain">Domain</p>
+            <h2 id="detail-title">Select a process</h2>
+          </div>
+          <span id="detail-tier" class="tier">Tier</span>
+        </div>
+        <div class="metric-grid">
+          <div><span>Roadmap score</span><strong id="detail-score">0</strong></div>
+          <div><span>Reliability</span><strong id="detail-reliability">0%</strong></div>
+          <div><span>Members touched</span><strong id="detail-members">0</strong></div>
+          <div><span>Revenue leakage</span><strong id="detail-leakage">$0</strong></div>
+        </div>
+        <div class="chart-wrap">
+          <div class="bar-labels">
+            <span>Priority mix</span>
+            <span id="priority-total">0</span>
+          </div>
+          <div id="priority-bars" class="priority-bars"></div>
+        </div>
+        <div class="detail-columns">
+          <article>
+            <span>Owner</span>
+            <strong id="detail-owner">Owner</strong>
+          </article>
+          <article>
+            <span>Platforms</span>
+            <strong id="detail-platforms">Platforms</strong>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="panel full-panel" id="roadmap">
+      <div class="section-heading">
+        <p>Sequenced delivery</p>
+        <h2>Roadmap Queue</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Initiative</th>
+              <th>Owner</th>
+              <th>Tier</th>
+              <th>Score</th>
+              <th>Metric</th>
+            </tr>
+          </thead>
+          <tbody id="roadmap-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel full-panel" id="prd">
+      <div class="section-heading">
+        <p>Delivery definition</p>
+        <h2>PRD Cards</h2>
+      </div>
+      <div id="prd-grid" class="prd-grid"></div>
+    </section>
+
+    <section class="controls-grid" id="controls">
+      <section class="panel">
+        <div class="section-heading">
+          <p>Metric readiness</p>
+          <h2>Data Trust</h2>
+        </div>
+        <div id="quality-list" class="quality-list"></div>
+      </section>
+      <section class="panel">
+        <div class="section-heading">
+          <p>Systems follow up</p>
+          <h2>Control Queue</h2>
+        </div>
+        <div id="control-list" class="control-list"></div>
+      </section>
     </section>
   </main>
+
+  <script type="module" src="src/app.js"></script>
 </body>
 </html>

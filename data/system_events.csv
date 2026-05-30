@@ -1,0 +1,191 @@
+event_id,event_date,process_id,source_system,event_type,severity,estimated_impact,owner_response
+EV0001,2026-03-09,VND-012,carrier_events,member_escalation,High,51722,Backlog candidate
+EV0002,2026-02-02,SUB-014,commerce_checkout,finance_exception,High,47853,Vendor follow up
+EV0003,2026-03-16,RMA-004,oms_fulfillment,member_escalation,High,64654,Vendor follow up
+EV0004,2026-03-30,DAT-011,commerce_checkout,integration_error,High,43209,Needs discovery
+EV0005,2026-04-20,AI-013,amplitude_events,metric_qa_failure,High,46063,Vendor follow up
+EV0006,2026-01-19,INT-008,netsuite_finance,vendor_sla_miss,High,78130,Backlog candidate
+EV0007,2026-01-12,SUB-014,billing_subscription,member_escalation,High,71680,Instrument first
+EV0008,2026-03-23,RMA-004,oms_fulfillment,finance_exception,High,57936,Needs discovery
+EV0009,2026-04-06,INT-008,netsuite_finance,member_escalation,High,73707,Backlog candidate
+EV0010,2026-03-16,DAT-011,amplitude_events,stakeholder_request,High,42389,Needs discovery
+EV0011,2026-02-02,FIN-006,billing_subscription,manual_workaround,High,60542,Instrument first
+EV0012,2026-02-02,CRM-007,commerce_checkout,metric_qa_failure,High,40560,Backlog candidate
+EV0013,2026-01-05,AI-013,sigma_marts,finance_exception,High,50754,Needs discovery
+EV0014,2026-03-30,RMA-004,netsuite_finance,vendor_sla_miss,High,61522,Instrument first
+EV0015,2026-03-09,LOC-010,carrier_events,member_escalation,High,52571,Needs discovery
+EV0016,2026-02-02,SUB-002,amplitude_events,member_escalation,High,81436,Needs discovery
+EV0017,2026-03-23,LOC-010,netsuite_finance,finance_exception,High,34584,Needs discovery
+EV0018,2026-02-02,RMA-004,salesforce_crm,metric_qa_failure,High,67291,Control gap
+EV0019,2026-01-05,SUB-014,billing_subscription,metric_qa_failure,High,86828,Vendor follow up
+EV0020,2026-01-12,VND-012,sigma_marts,finance_exception,High,35594,Vendor follow up
+EV0021,2026-02-23,INT-008,sigma_marts,manual_workaround,High,86070,Needs discovery
+EV0022,2026-02-16,SUB-001,billing_subscription,stakeholder_request,High,30629,Vendor follow up
+EV0023,2026-04-06,SUB-002,billing_subscription,vendor_sla_miss,High,63685,Needs discovery
+EV0024,2026-03-02,INV-009,commerce_checkout,member_escalation,High,75252,Backlog candidate
+EV0025,2026-04-13,INV-009,commerce_checkout,vendor_sla_miss,High,65764,Vendor follow up
+EV0026,2026-03-30,CRM-007,salesforce_crm,metric_qa_failure,High,40153,Needs discovery
+EV0027,2026-04-13,SUB-002,amplitude_events,stakeholder_request,High,76603,Needs discovery
+EV0028,2026-04-20,INV-009,commerce_checkout,finance_exception,High,57096,Backlog candidate
+EV0029,2026-01-05,SUB-002,commerce_checkout,manual_workaround,High,88484,Vendor follow up
+EV0030,2026-03-16,SUB-001,billing_subscription,manual_workaround,High,41103,Needs discovery
+EV0031,2026-01-19,AI-013,salesforce_crm,vendor_sla_miss,High,42634,Instrument first
+EV0032,2026-02-23,CRM-007,commerce_checkout,metric_qa_failure,High,39315,Vendor follow up
+EV0033,2026-03-23,SUB-014,billing_subscription,finance_exception,High,58994,Control gap
+EV0034,2026-03-02,LOC-010,netsuite_finance,manual_workaround,High,43105,Needs discovery
+EV0035,2026-03-02,DAT-011,commerce_checkout,metric_qa_failure,High,29842,Instrument first
+EV0036,2026-03-23,AI-013,salesforce_crm,metric_qa_failure,High,38896,Needs discovery
+EV0037,2026-01-26,LOC-010,netsuite_finance,finance_exception,High,44626,Control gap
+EV0038,2026-02-09,RMA-004,netsuite_finance,member_escalation,High,64775,Vendor follow up
+EV0039,2026-02-09,AI-013,sigma_marts,finance_exception,High,51347,Needs discovery
+EV0040,2026-04-06,RET-005,carrier_events,metric_qa_failure,High,53631,Backlog candidate
+EV0041,2026-03-23,VND-012,sigma_marts,vendor_sla_miss,High,40682,Backlog candidate
+EV0042,2026-01-12,SUB-002,amplitude_events,stakeholder_request,High,33246,Needs discovery
+EV0043,2026-01-12,INV-009,carrier_events,integration_error,High,69001,Vendor follow up
+EV0044,2026-04-06,CRM-007,commerce_checkout,member_escalation,High,43345,Vendor follow up
+EV0045,2026-03-16,CRM-007,commerce_checkout,metric_qa_failure,High,36472,Vendor follow up
+EV0046,2026-04-13,DAT-011,commerce_checkout,integration_error,High,33803,Control gap
+EV0047,2026-03-09,DAT-011,sigma_marts,integration_error,High,39047,Needs discovery
+EV0048,2026-01-05,LOC-010,commerce_checkout,integration_error,High,59085,Needs discovery
+EV0049,2026-01-26,ORD-003,carrier_events,vendor_sla_miss,High,73207,Vendor follow up
+EV0050,2026-02-23,INV-009,carrier_events,integration_error,High,59171,Needs discovery
+EV0051,2026-01-26,RMA-004,salesforce_crm,metric_qa_failure,High,52092,Backlog candidate
+EV0052,2026-03-30,INV-009,commerce_checkout,integration_error,High,58481,Backlog candidate
+EV0053,2026-02-23,RMA-004,oms_fulfillment,metric_qa_failure,High,36525,Vendor follow up
+EV0054,2026-03-09,SUB-001,commerce_checkout,metric_qa_failure,High,42055,Instrument first
+EV0055,2026-01-26,FIN-006,sigma_marts,integration_error,High,77053,Instrument first
+EV0056,2026-02-09,RET-005,carrier_events,finance_exception,High,51156,Control gap
+EV0057,2026-03-30,RET-005,salesforce_crm,vendor_sla_miss,High,50474,Backlog candidate
+EV0058,2026-01-05,ORD-003,salesforce_crm,manual_workaround,High,76387,Vendor follow up
+EV0059,2026-02-09,CRM-007,commerce_checkout,integration_error,High,46063,Vendor follow up
+EV0060,2026-03-16,FIN-006,sigma_marts,metric_qa_failure,High,88619,Needs discovery
+EV0061,2026-03-23,SUB-001,amplitude_events,stakeholder_request,High,45861,Control gap
+EV0062,2026-04-20,INT-008,netsuite_finance,integration_error,High,54175,Control gap
+EV0063,2026-02-16,SUB-002,billing_subscription,vendor_sla_miss,High,81358,Control gap
+EV0064,2026-02-09,ORD-003,carrier_events,integration_error,High,83471,Vendor follow up
+EV0065,2026-03-02,RET-005,salesforce_crm,manual_workaround,High,55989,Needs discovery
+EV0066,2026-03-09,SUB-014,amplitude_events,metric_qa_failure,High,74563,Control gap
+EV0067,2026-03-09,INV-009,commerce_checkout,stakeholder_request,High,48941,Needs discovery
+EV0068,2026-03-30,ORD-003,salesforce_crm,finance_exception,High,77358,Vendor follow up
+EV0069,2026-01-19,CRM-007,billing_subscription,member_escalation,High,36801,Vendor follow up
+EV0070,2026-03-09,RMA-004,salesforce_crm,member_escalation,High,57283,Needs discovery
+EV0071,2026-03-02,INT-008,salesforce_crm,finance_exception,High,75617,Backlog candidate
+EV0072,2026-04-20,LOC-010,netsuite_finance,integration_error,High,36941,Instrument first
+EV0073,2026-01-26,INT-008,salesforce_crm,stakeholder_request,High,67235,Vendor follow up
+EV0074,2026-01-19,SUB-001,amplitude_events,finance_exception,High,44119,Needs discovery
+EV0075,2026-04-13,CRM-007,salesforce_crm,vendor_sla_miss,High,55182,Needs discovery
+EV0076,2026-01-19,SUB-014,commerce_checkout,member_escalation,High,57933,Needs discovery
+EV0077,2026-03-02,FIN-006,netsuite_finance,finance_exception,High,65645,Control gap
+EV0078,2026-02-02,LOC-010,carrier_events,member_escalation,High,67581,Instrument first
+EV0079,2026-03-30,SUB-002,billing_subscription,vendor_sla_miss,High,43067,Backlog candidate
+EV0080,2026-01-05,RMA-004,oms_fulfillment,finance_exception,High,55717,Vendor follow up
+EV0081,2026-02-16,ORD-003,salesforce_crm,member_escalation,High,76837,Instrument first
+EV0082,2026-02-09,FIN-006,sigma_marts,manual_workaround,High,75170,Needs discovery
+EV0083,2026-03-16,VND-012,oms_fulfillment,finance_exception,High,51849,Control gap
+EV0084,2026-03-30,INT-008,sigma_marts,metric_qa_failure,High,83208,Needs discovery
+EV0085,2026-02-23,FIN-006,billing_subscription,member_escalation,High,87482,Control gap
+EV0086,2026-02-23,VND-012,sigma_marts,integration_error,High,54497,Needs discovery
+EV0087,2026-03-09,FIN-006,sigma_marts,metric_qa_failure,High,80507,Vendor follow up
+EV0088,2026-02-09,SUB-014,amplitude_events,metric_qa_failure,High,59774,Backlog candidate
+EV0089,2026-03-30,SUB-014,amplitude_events,stakeholder_request,High,93510,Vendor follow up
+EV0090,2026-02-23,RET-005,carrier_events,manual_workaround,High,57561,Needs discovery
+EV0091,2026-01-12,DAT-011,sigma_marts,metric_qa_failure,High,34576,Instrument first
+EV0092,2026-03-23,DAT-011,commerce_checkout,finance_exception,High,41062,Vendor follow up
+EV0093,2026-04-13,SUB-001,amplitude_events,vendor_sla_miss,High,32203,Instrument first
+EV0094,2026-04-20,FIN-006,netsuite_finance,vendor_sla_miss,High,76235,Control gap
+EV0095,2026-04-06,RMA-004,netsuite_finance,manual_workaround,High,53684,Vendor follow up
+EV0096,2026-02-02,INT-008,netsuite_finance,stakeholder_request,High,75438,Backlog candidate
+EV0097,2026-04-06,SUB-014,amplitude_events,integration_error,High,59484,Instrument first
+EV0098,2026-01-19,FIN-006,billing_subscription,vendor_sla_miss,High,79259,Vendor follow up
+EV0099,2026-03-16,SUB-002,amplitude_events,finance_exception,High,75203,Needs discovery
+EV0100,2026-01-19,ORD-003,carrier_events,member_escalation,High,84599,Vendor follow up
+EV0101,2026-04-13,AI-013,sigma_marts,integration_error,High,58453,Control gap
+EV0102,2026-02-16,AI-013,amplitude_events,member_escalation,High,54190,Vendor follow up
+EV0103,2026-03-23,SUB-002,amplitude_events,member_escalation,High,59192,Vendor follow up
+EV0104,2026-01-26,SUB-001,amplitude_events,member_escalation,High,20330,Backlog candidate
+EV0105,2026-01-19,DAT-011,commerce_checkout,integration_error,High,50286,Needs discovery
+EV0106,2026-03-30,SUB-001,commerce_checkout,metric_qa_failure,High,26243,Control gap
+EV0107,2026-02-16,INV-009,commerce_checkout,vendor_sla_miss,High,63506,Needs discovery
+EV0108,2026-04-06,ORD-003,oms_fulfillment,manual_workaround,High,68716,Instrument first
+EV0109,2026-03-09,SUB-002,commerce_checkout,manual_workaround,High,59938,Needs discovery
+EV0110,2026-03-23,ORD-003,oms_fulfillment,manual_workaround,High,68005,Instrument first
+EV0111,2026-03-30,LOC-010,carrier_events,integration_error,High,58874,Control gap
+EV0112,2026-01-26,RET-005,salesforce_crm,manual_workaround,High,49501,Instrument first
+EV0113,2026-02-16,RET-005,salesforce_crm,metric_qa_failure,High,45968,Instrument first
+EV0114,2026-03-02,AI-013,amplitude_events,integration_error,High,55439,Needs discovery
+EV0115,2026-01-05,INT-008,sigma_marts,stakeholder_request,High,92293,Instrument first
+EV0116,2026-03-23,INT-008,netsuite_finance,integration_error,High,78644,Control gap
+EV0117,2026-04-06,SUB-001,amplitude_events,integration_error,High,32881,Vendor follow up
+EV0118,2026-04-20,DAT-011,sigma_marts,finance_exception,High,40524,Needs discovery
+EV0119,2026-01-19,VND-012,sigma_marts,finance_exception,High,55084,Needs discovery
+EV0120,2026-01-12,CRM-007,salesforce_crm,vendor_sla_miss,High,35954,Control gap
+EV0121,2026-04-06,FIN-006,billing_subscription,stakeholder_request,High,66414,Backlog candidate
+EV0122,2026-02-16,RMA-004,netsuite_finance,finance_exception,High,54786,Instrument first
+EV0123,2026-02-02,INV-009,commerce_checkout,metric_qa_failure,High,64417,Vendor follow up
+EV0124,2026-02-16,CRM-007,salesforce_crm,finance_exception,High,46804,Control gap
+EV0125,2026-02-23,SUB-001,commerce_checkout,integration_error,High,31306,Vendor follow up
+EV0126,2026-04-13,INT-008,sigma_marts,vendor_sla_miss,High,92544,Instrument first
+EV0127,2026-02-23,SUB-014,amplitude_events,integration_error,High,67193,Control gap
+EV0128,2026-02-23,LOC-010,netsuite_finance,vendor_sla_miss,High,51655,Vendor follow up
+EV0129,2026-02-09,VND-012,sigma_marts,vendor_sla_miss,High,40849,Needs discovery
+EV0130,2026-01-19,LOC-010,carrier_events,member_escalation,High,54010,Control gap
+EV0131,2026-03-09,CRM-007,salesforce_crm,stakeholder_request,High,49447,Needs discovery
+EV0132,2026-02-09,INV-009,commerce_checkout,manual_workaround,High,83877,Instrument first
+EV0133,2026-04-20,RET-005,netsuite_finance,metric_qa_failure,High,55695,Needs discovery
+EV0134,2026-02-16,INT-008,salesforce_crm,stakeholder_request,High,53193,Instrument first
+EV0135,2026-01-12,RMA-004,oms_fulfillment,vendor_sla_miss,High,55006,Control gap
+EV0136,2026-04-20,RMA-004,netsuite_finance,vendor_sla_miss,High,57652,Backlog candidate
+EV0137,2026-01-12,FIN-006,netsuite_finance,manual_workaround,High,105973,Control gap
+EV0138,2026-02-02,ORD-003,oms_fulfillment,stakeholder_request,High,75611,Needs discovery
+EV0139,2026-02-09,INT-008,sigma_marts,manual_workaround,High,88572,Vendor follow up
+EV0140,2026-02-16,LOC-010,netsuite_finance,finance_exception,High,38160,Vendor follow up
+EV0141,2026-01-26,VND-012,carrier_events,finance_exception,High,49544,Vendor follow up
+EV0142,2026-02-09,SUB-001,billing_subscription,vendor_sla_miss,High,43100,Vendor follow up
+EV0143,2026-02-02,RET-005,carrier_events,finance_exception,High,43627,Backlog candidate
+EV0144,2026-02-02,AI-013,amplitude_events,metric_qa_failure,High,53611,Control gap
+EV0145,2026-03-23,INV-009,oms_fulfillment,stakeholder_request,High,49750,Vendor follow up
+EV0146,2026-01-19,RMA-004,oms_fulfillment,stakeholder_request,High,45000,Control gap
+EV0147,2026-04-13,FIN-006,billing_subscription,vendor_sla_miss,High,86341,Control gap
+EV0148,2026-01-05,DAT-011,commerce_checkout,metric_qa_failure,High,37370,Vendor follow up
+EV0149,2026-02-02,VND-012,oms_fulfillment,integration_error,High,46803,Vendor follow up
+EV0150,2026-03-02,VND-012,sigma_marts,integration_error,High,56651,Needs discovery
+EV0151,2026-03-16,ORD-003,carrier_events,metric_qa_failure,High,67757,Backlog candidate
+EV0152,2026-03-02,SUB-001,amplitude_events,metric_qa_failure,High,29252,Needs discovery
+EV0153,2026-04-06,LOC-010,netsuite_finance,integration_error,High,41503,Needs discovery
+EV0154,2026-01-12,SUB-001,commerce_checkout,finance_exception,High,42138,Needs discovery
+EV0155,2026-03-09,AI-013,amplitude_events,finance_exception,High,45720,Vendor follow up
+EV0156,2026-04-20,SUB-001,commerce_checkout,integration_error,High,23360,Vendor follow up
+EV0157,2026-04-13,RMA-004,oms_fulfillment,metric_qa_failure,High,37204,Backlog candidate
+EV0158,2026-04-20,CRM-007,billing_subscription,metric_qa_failure,High,45111,Control gap
+EV0159,2026-01-12,INT-008,netsuite_finance,manual_workaround,High,82843,Needs discovery
+EV0160,2026-03-16,INV-009,carrier_events,integration_error,High,59094,Needs discovery
+EV0161,2026-02-02,SUB-001,amplitude_events,finance_exception,High,28183,Needs discovery
+EV0162,2026-03-16,AI-013,sigma_marts,finance_exception,High,50826,Backlog candidate
+EV0163,2026-01-26,SUB-002,amplitude_events,integration_error,High,40595,Vendor follow up
+EV0164,2026-04-13,LOC-010,commerce_checkout,member_escalation,High,57710,Needs discovery
+EV0165,2026-03-30,FIN-006,sigma_marts,member_escalation,High,79276,Instrument first
+EV0166,2026-02-16,DAT-011,commerce_checkout,metric_qa_failure,High,43563,Backlog candidate
+EV0167,2026-03-16,INT-008,netsuite_finance,stakeholder_request,High,99535,Instrument first
+EV0168,2026-01-05,FIN-006,billing_subscription,vendor_sla_miss,High,83139,Backlog candidate
+EV0169,2026-01-19,RET-005,salesforce_crm,stakeholder_request,High,79567,Vendor follow up
+EV0170,2026-02-23,ORD-003,oms_fulfillment,integration_error,High,60265,Instrument first
+EV0171,2026-03-23,RET-005,netsuite_finance,integration_error,High,76768,Vendor follow up
+EV0172,2026-03-16,RET-005,carrier_events,stakeholder_request,High,66849,Needs discovery
+EV0173,2026-01-19,SUB-002,commerce_checkout,stakeholder_request,High,67129,Backlog candidate
+EV0174,2026-01-05,INV-009,oms_fulfillment,vendor_sla_miss,High,40737,Backlog candidate
+EV0175,2026-01-26,SUB-014,amplitude_events,stakeholder_request,High,61593,Instrument first
+EV0176,2026-01-12,AI-013,sigma_marts,stakeholder_request,High,52687,Instrument first
+EV0177,2026-03-02,SUB-002,billing_subscription,vendor_sla_miss,High,63419,Backlog candidate
+EV0178,2026-01-19,INV-009,oms_fulfillment,vendor_sla_miss,High,93707,Instrument first
+EV0179,2026-01-26,DAT-011,commerce_checkout,member_escalation,High,38488,Backlog candidate
+EV0180,2026-04-20,SUB-014,commerce_checkout,member_escalation,High,80495,Backlog candidate
+EV0181,2026-03-16,LOC-010,carrier_events,manual_workaround,High,37125,Instrument first
+EV0182,2026-02-02,DAT-011,commerce_checkout,vendor_sla_miss,High,32680,Needs discovery
+EV0183,2026-03-02,RMA-004,salesforce_crm,integration_error,High,34379,Needs discovery
+EV0184,2026-03-23,FIN-006,sigma_marts,finance_exception,High,102327,Control gap
+EV0185,2026-01-12,ORD-003,carrier_events,manual_workaround,High,70508,Backlog candidate
+EV0186,2026-01-05,SUB-001,billing_subscription,stakeholder_request,High,44662,Control gap
+EV0187,2026-02-16,VND-012,sigma_marts,vendor_sla_miss,High,43138,Backlog candidate
+EV0188,2026-01-05,RET-005,salesforce_crm,finance_exception,High,52422,Instrument first
+EV0189,2026-03-30,AI-013,sigma_marts,manual_workaround,High,42889,Instrument first
+EV0190,2026-02-09,LOC-010,netsuite_finance,metric_qa_failure,High,49483,Backlog candidate

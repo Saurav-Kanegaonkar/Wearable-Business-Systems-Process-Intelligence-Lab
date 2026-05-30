@@ -1,0 +1,15 @@
+process_id,process_name,domain,platforms,owner,stage
+SUB-001,Trial to paid activation,Subscription lifecycle,"Commerce, Billing, Amplitude",Growth Product,Member conversion
+SUB-002,Failed payment recovery,Subscription lifecycle,"Billing, CRM, Sigma",Commerce Product,Retention
+ORD-003,Order orchestration and shipping promise,Physical product logistics,"OMS, 3PL portal, CRM",Fulfillment Ops,Order to delivery
+RMA-004,Warranty and device replacement loop,Member support,"CRM, Inventory, Support macros",Member Experience,Post purchase support
+RET-005,"Returns, refunds, and restocking",Reverse logistics,"Commerce, CRM, NetSuite",Operations Product,Returns
+FIN-006,Revenue recognition and close support,Finance systems,"NetSuite, Billing, Warehouse",Finance Systems,Month end close
+CRM-007,Case routing and entitlement context,Member support,"Salesforce, CRM, Knowledge base",Support Systems,Issue resolution
+INT-008,NetSuite and CRM account synchronization,Integration reliability,"NetSuite, Salesforce, iPaaS",Business Systems,Record synchronization
+INV-009,Inventory availability and preorder controls,Supply chain,"Inventory, Commerce, 3PL portal",Supply Chain,Availability promise
+LOC-010,"International tax, duty, and address validation",International commerce,"Checkout, Tax engine, Carrier APIs",International Ops,Checkout
+DAT-011,Amplitude and Sigma metric readiness,Analytics enablement,"Amplitude, Sigma, Warehouse",Product Analytics,Measurement
+VND-012,3PL vendor SLA governance,Vendor operations,"3PL portal, OMS, Scorecards",Logistics Vendor Mgmt,Vendor performance
+AI-013,AI assisted process documentation,Product operations,"Docs, Workflow builder, Jira",Product Ops,Delivery acceleration
+SUB-014,"Membership pause, cancel, and winback",Subscription lifecycle,"Commerce, Billing, CRM",Lifecycle Product,Save and winback

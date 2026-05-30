@@ -1,0 +1,15 @@
+process_id,process_name,domain,owner,platforms,affected_members,manual_hours,support_contacts,exception_count,revenue_leakage,event_impact,avg_reliability,avg_data_confidence,avg_sla_miss_rate,avg_defect_rate,value_score,roadmap_score,tier
+SUB-002,Failed payment recovery,Subscription lifecycle,Commerce Product,"Billing, CRM, Sigma",315767,3976,23872,3583,1870254,833355,73.6,70.3,0.269,0.163,90.6,57.2,Now
+SUB-001,Trial to paid activation,Subscription lifecycle,Growth Product,"Commerce, Billing, Amplitude",247009,2765,16843,2791,914633,557425,77.0,76.4,0.237,0.135,78.7,55.3,Now
+CRM-007,Case routing and entitlement context,Member support,Support Systems,"Salesforce, CRM, Knowledge base",288442,5021,19794,3071,780704,515207,76.5,76.5,0.238,0.138,77.3,54.1,Now
+SUB-014,"Membership pause, cancel, and winback",Subscription lifecycle,Lifecycle Product,"Commerce, Billing, CRM",258587,4591,19890,3258,2068890,819900,74.0,66.7,0.265,0.186,91.2,53.9,Now
+RET-005,"Returns, refunds, and restocking",Reverse logistics,Operations Product,"Commerce, CRM, NetSuite",129048,3803,10272,2521,1605763,739208,73.1,66.2,0.278,0.191,89.6,52.0,Now
+RMA-004,Warranty and device replacement loop,Member support,Member Experience,"CRM, Inventory, Support macros",204450,4670,15741,2931,1346299,855506,73.7,67.1,0.268,0.18,87.8,51.6,Now
+AI-013,AI assisted process documentation,Product operations,Product Ops,"Docs, Workflow builder, Jira",81787,6080,4984,1696,456032,643509,81.6,73.6,0.188,0.143,73.9,50.8,Now
+INV-009,Inventory availability and preorder controls,Supply chain,Supply Chain,"Inventory, Commerce, 3PL portal",233251,4511,19645,3437,1861150,888794,69.4,63.8,0.303,0.2,93.4,50.1,Now
+VND-012,3PL vendor SLA governance,Vendor operations,Logistics Vendor Mgmt,"3PL portal, OMS, Scorecards",188192,4132,14441,2798,1078585,526413,73.3,69.9,0.27,0.173,82.5,50.1,Now
+ORD-003,Order orchestration and shipping promise,Physical product logistics,Fulfillment Ops,"OMS, 3PL portal, CRM",375883,5845,31785,4374,1527563,882721,69.9,64.6,0.303,0.201,91.6,49.7,Now
+LOC-010,"International tax, duty, and address validation",International commerce,International Ops,"Checkout, Tax engine, Carrier APIs",167792,3540,14568,3004,1284466,727013,69.1,58.8,0.309,0.216,89.4,41.8,Next
+FIN-006,Revenue recognition and close support,Finance systems,Finance Systems,"NetSuite, Billing, Warehouse",95745,6640,8472,2705,1872400,1213982,65.5,60.3,0.32,0.216,95.0,40.9,Next
+DAT-011,Amplitude and Sigma metric readiness,Analytics enablement,Product Analytics,"Amplitude, Sigma, Warehouse",110744,3605,8294,2146,758286,506839,77.0,57.7,0.234,0.216,80.0,38.8,Next
+INT-008,NetSuite and CRM account synchronization,Integration reliability,Business Systems,"NetSuite, Salesforce, iPaaS",154452,6537,13730,3142,1746080,1181204,65.8,56.9,0.32,0.219,95.4,37.3,Next

@@ -1,0 +1,9 @@
+check_id,source_system,description,owner,critical_keys,records_tested,fail_rate,status,recommended_fix
+DQ-01,commerce_checkout,Checkout and order capture,Commerce Product,"checkout_id, order_id, member_id",27034,0.119,Yellow,Automate freshness monitor before roadmap readout
+DQ-02,billing_subscription,Subscription billing and payment state,Finance Systems,"subscription_id, invoice_id, payment_status",58723,0.116,Yellow,Create exception owner and aging threshold
+DQ-03,netsuite_finance,"Revenue recognition, refunds, and close",Finance Systems,"journal_id, refund_id, item_id",77866,0.107,Yellow,Define event contract and block uncertified fields from leadership metrics
+DQ-04,salesforce_crm,"Cases, entitlements, and account records",Support Systems,"case_id, account_id, entitlement_id",56219,0.103,Green,Backfill missing lineage before launch decision
+DQ-05,oms_fulfillment,"Order routing, pick status, shipment promises",Fulfillment Ops,"order_id, warehouse_id, carrier_id",49795,0.116,Yellow,Automate freshness monitor before roadmap readout
+DQ-06,carrier_events,Carrier scans and delivery milestones,Logistics Vendor Mgmt,"tracking_id, scan_code, delivery_date",82665,0.122,Red,Add reconciliation query to weekly operating review
+DQ-07,amplitude_events,Product funnel and member behavior telemetry,Product Analytics,"event_name, member_id, device_id",89638,0.116,Yellow,Add reconciliation query to weekly operating review
+DQ-08,sigma_marts,Curated reporting and operating marts,Product Analytics,"metric_id, process_id, report_date",71744,0.097,Green,Define event contract and block uncertified fields from leadership metrics

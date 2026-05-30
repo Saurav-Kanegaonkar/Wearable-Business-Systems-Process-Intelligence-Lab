@@ -1,0 +1,15 @@
+control_id,process_id,control_name,source_systems,test_type,risk_addressed,control_status,priority
+CTRL-SUB-001,SUB-001,Activation event contract and checkout handoff audit,"Commerce, Billing, Amplitude",Freshness,Leadership metric drift,Ready to automate,Now
+CTRL-SUB-002,SUB-002,Payment retry outcome reconciliation,"Billing, CRM, Sigma",Completeness,Leadership metric drift,Manual review,Now
+CTRL-ORD-003,ORD-003,Promise date versus carrier milestone monitor,"OMS, 3PL portal, CRM",Lineage,Member support blind spot,Needs owner,Now
+CTRL-RMA-004,RMA-004,Replacement entitlement and inventory match check,"CRM, Inventory, Support macros",Lineage,Finance exception leakage,Needs owner,Now
+CTRL-RET-005,RET-005,Return authorization to refund reconciliation,"Commerce, CRM, NetSuite",Completeness,Leadership metric drift,Needs owner,Now
+CTRL-FIN-006,FIN-006,Billing to NetSuite close variance control,"NetSuite, Billing, Warehouse",Duplicate detection,Vendor SLA dispute,Needs owner,Next
+CTRL-CRM-007,CRM-007,Case routing context completeness check,"Salesforce, CRM, Knowledge base",Completeness,Member support blind spot,Ready to automate,Now
+CTRL-INT-008,INT-008,Integration replay and duplicate account control,"NetSuite, Salesforce, iPaaS",Completeness,Vendor SLA dispute,Needs owner,Next
+CTRL-INV-009,INV-009,Sellable inventory and preorder rule validation,"Inventory, Commerce, 3PL portal",Reconciliation,Member support blind spot,Needs owner,Now
+CTRL-LOC-010,LOC-010,"Tax, duty, and address validation exception audit","Checkout, Tax engine, Carrier APIs",Freshness,Roadmap confidence gap,Needs owner,Next
+CTRL-DAT-011,DAT-011,Amplitude to Sigma metric lineage check,"Amplitude, Sigma, Warehouse",Reconciliation,Leadership metric drift,Needs owner,Next
+CTRL-VND-012,VND-012,3PL SLA evidence completeness check,"3PL portal, OMS, Scorecards",Duplicate detection,Leadership metric drift,Manual review,Now
+CTRL-AI-013,AI-013,AI-generated artifact review gate,"Docs, Workflow builder, Jira",Completeness,Finance exception leakage,Manual review,Now
+CTRL-SUB-014,SUB-014,Cancel reason and save offer outcome audit,"Commerce, Billing, CRM",Duplicate detection,Leadership metric drift,Needs owner,Now
