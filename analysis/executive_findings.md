@@ -6,8 +6,8 @@ I joined 5,040 daily metric rows, 760 source events, and 220 action candidates f
 
 ## Findings
 
-- The highest-priority business process is BUS008 with a priority score of 94.31.
-- The top queue combines 50.7 average risk with 80.9 quality score and $794,822 estimated impact.
+- The highest-priority business process is BUS017 with a priority score of 96.76.
+- The top queue combines 54.2 average risk with 79.2 quality score and $791,024 estimated impact.
 - The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
 
 ## Recommendation

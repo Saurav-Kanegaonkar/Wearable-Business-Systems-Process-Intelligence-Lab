@@ -1,221 +1,221 @@
 action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
-ACT0001,BUS034,monitor,36,22.1,Proposed
-ACT0002,BUS023,monitor,4,2.3,Proposed
-ACT0003,BUS017,escalate,31,14.3,Ready
-ACT0004,BUS016,validate,42,2.4,Complete
-ACT0005,BUS031,prioritize,42,20.9,Proposed
-ACT0006,BUS033,monitor,41,9.8,In Review
-ACT0007,BUS002,automate,36,12.1,Ready
-ACT0008,BUS033,validate,8,19.9,Ready
-ACT0009,BUS028,automate,31,13.3,Complete
-ACT0010,BUS026,prioritize,11,14.7,Ready
-ACT0011,BUS022,monitor,36,2.8,In Review
-ACT0012,BUS026,automate,9,11.2,Ready
-ACT0013,BUS016,prioritize,32,11.5,Ready
-ACT0014,BUS028,automate,11,7.1,Proposed
-ACT0015,BUS036,escalate,15,15.2,Ready
-ACT0016,BUS036,validate,33,11.8,Complete
-ACT0017,BUS003,monitor,23,10.3,In Review
-ACT0018,BUS025,escalate,25,5.6,In Review
-ACT0019,BUS020,validate,2,13.0,Ready
-ACT0020,BUS012,validate,27,16.5,Proposed
-ACT0021,BUS029,automate,33,18.8,Proposed
-ACT0022,BUS003,validate,35,6.9,In Review
-ACT0023,BUS019,document,16,19.7,Proposed
-ACT0024,BUS017,monitor,3,10.5,In Review
-ACT0025,BUS025,escalate,3,4.5,Proposed
-ACT0026,BUS015,validate,2,11.2,Complete
-ACT0027,BUS027,monitor,28,19.4,Ready
-ACT0028,BUS036,escalate,10,11.1,Complete
-ACT0029,BUS021,monitor,8,20.8,Ready
-ACT0030,BUS006,monitor,18,21.5,Proposed
-ACT0031,BUS014,document,31,9.5,Complete
-ACT0032,BUS005,monitor,24,22.6,In Review
-ACT0033,BUS033,automate,18,23.3,Proposed
-ACT0034,BUS001,document,9,13.6,In Review
-ACT0035,BUS012,escalate,31,8.7,Ready
-ACT0036,BUS036,prioritize,16,14.7,Complete
-ACT0037,BUS003,validate,9,11.5,In Review
-ACT0038,BUS005,validate,39,8.8,Proposed
-ACT0039,BUS028,prioritize,31,10.7,In Review
-ACT0040,BUS033,monitor,35,12.6,Proposed
-ACT0041,BUS032,prioritize,26,10.5,Ready
-ACT0042,BUS011,document,2,12.9,Complete
-ACT0043,BUS003,automate,8,7.3,Ready
-ACT0044,BUS019,prioritize,33,23.3,Proposed
-ACT0045,BUS019,validate,41,13.4,Ready
-ACT0046,BUS031,escalate,39,8.8,In Review
-ACT0047,BUS023,document,27,15.1,Proposed
-ACT0048,BUS028,escalate,4,9.9,Complete
-ACT0049,BUS035,monitor,41,4.0,In Review
-ACT0050,BUS002,escalate,26,19.9,In Review
-ACT0051,BUS022,document,4,21.9,Proposed
-ACT0052,BUS015,monitor,22,20.4,Complete
-ACT0053,BUS016,escalate,43,14.5,Complete
-ACT0054,BUS016,document,31,23.8,In Review
-ACT0055,BUS028,monitor,24,15.7,In Review
-ACT0056,BUS033,monitor,4,13.9,In Review
-ACT0057,BUS027,validate,14,19.4,Complete
-ACT0058,BUS031,escalate,39,10.1,In Review
-ACT0059,BUS032,document,21,4.1,Complete
-ACT0060,BUS020,document,40,6.6,Ready
-ACT0061,BUS018,validate,27,5.7,In Review
-ACT0062,BUS012,monitor,40,14.5,Complete
-ACT0063,BUS029,monitor,21,20.4,Ready
-ACT0064,BUS027,prioritize,31,4.2,Ready
-ACT0065,BUS010,monitor,41,9.9,Ready
-ACT0066,BUS020,monitor,34,17.6,In Review
-ACT0067,BUS036,automate,19,13.2,In Review
-ACT0068,BUS031,prioritize,38,2.2,In Review
-ACT0069,BUS022,monitor,5,8.4,Proposed
-ACT0070,BUS003,automate,27,13.7,Complete
-ACT0071,BUS031,escalate,32,23.9,Proposed
-ACT0072,BUS015,prioritize,4,13.9,Proposed
-ACT0073,BUS013,automate,27,16.5,Ready
-ACT0074,BUS001,document,37,15.4,Proposed
-ACT0075,BUS019,monitor,12,7.7,Proposed
-ACT0076,BUS030,prioritize,33,3.1,Proposed
-ACT0077,BUS010,automate,28,4.7,In Review
-ACT0078,BUS012,document,4,4.7,Complete
-ACT0079,BUS005,monitor,35,2.8,Ready
-ACT0080,BUS028,monitor,12,21.2,Ready
-ACT0081,BUS021,document,40,21.6,In Review
-ACT0082,BUS027,escalate,20,22.8,Proposed
-ACT0083,BUS024,automate,14,11.2,Complete
-ACT0084,BUS016,validate,32,18.6,In Review
-ACT0085,BUS014,automate,11,11.7,Proposed
-ACT0086,BUS030,automate,3,4.5,In Review
-ACT0087,BUS010,validate,17,22.2,Ready
-ACT0088,BUS002,prioritize,21,14.5,Proposed
-ACT0089,BUS012,validate,43,13.0,In Review
-ACT0090,BUS032,validate,37,21.3,Proposed
-ACT0091,BUS008,escalate,35,15.9,Ready
-ACT0092,BUS035,document,4,19.2,In Review
-ACT0093,BUS005,document,8,14.6,In Review
-ACT0094,BUS022,monitor,29,21.9,Complete
-ACT0095,BUS021,escalate,26,13.0,Complete
-ACT0096,BUS034,prioritize,41,7.9,Proposed
-ACT0097,BUS011,validate,30,16.4,Complete
-ACT0098,BUS032,validate,10,10.0,Ready
-ACT0099,BUS021,automate,15,20.1,Complete
-ACT0100,BUS005,automate,19,10.3,In Review
-ACT0101,BUS021,escalate,23,21.5,In Review
-ACT0102,BUS034,validate,36,22.4,Ready
-ACT0103,BUS031,document,39,13.7,Proposed
-ACT0104,BUS015,prioritize,10,9.9,In Review
-ACT0105,BUS005,escalate,26,8.5,Ready
-ACT0106,BUS022,prioritize,43,23.1,In Review
-ACT0107,BUS011,monitor,8,22.0,Ready
-ACT0108,BUS028,document,12,15.5,Proposed
-ACT0109,BUS001,prioritize,18,21.5,In Review
-ACT0110,BUS028,document,9,10.2,In Review
-ACT0111,BUS013,document,43,16.5,Ready
-ACT0112,BUS033,prioritize,6,9.0,Complete
-ACT0113,BUS022,monitor,44,18.2,Proposed
-ACT0114,BUS007,automate,43,23.2,In Review
-ACT0115,BUS016,monitor,19,15.8,Complete
-ACT0116,BUS010,escalate,14,10.6,Proposed
-ACT0117,BUS008,prioritize,40,20.4,In Review
-ACT0118,BUS031,validate,28,6.8,Complete
-ACT0119,BUS014,escalate,7,13.5,In Review
-ACT0120,BUS011,validate,11,21.5,Ready
-ACT0121,BUS035,document,29,20.3,Proposed
-ACT0122,BUS007,automate,38,20.6,Ready
-ACT0123,BUS001,automate,6,10.9,In Review
-ACT0124,BUS016,monitor,4,7.6,In Review
-ACT0125,BUS019,document,10,22.9,Ready
-ACT0126,BUS006,document,21,14.7,Proposed
-ACT0127,BUS022,prioritize,32,21.7,Ready
-ACT0128,BUS009,prioritize,4,3.3,In Review
-ACT0129,BUS020,prioritize,6,17.3,Proposed
-ACT0130,BUS022,prioritize,15,23.8,In Review
-ACT0131,BUS035,escalate,35,8.0,Complete
-ACT0132,BUS031,validate,21,3.6,Complete
-ACT0133,BUS020,prioritize,40,5.5,Proposed
-ACT0134,BUS006,document,3,9.8,Proposed
-ACT0135,BUS015,validate,17,22.2,Ready
-ACT0136,BUS006,document,18,21.7,Complete
-ACT0137,BUS032,monitor,10,2.1,In Review
-ACT0138,BUS008,automate,33,19.3,Ready
-ACT0139,BUS001,escalate,15,21.2,Complete
-ACT0140,BUS036,document,21,12.1,Proposed
-ACT0141,BUS001,document,36,11.8,In Review
-ACT0142,BUS017,escalate,3,6.9,Ready
-ACT0143,BUS030,escalate,41,9.7,Proposed
-ACT0144,BUS029,escalate,37,4.2,In Review
-ACT0145,BUS035,prioritize,9,20.7,Complete
-ACT0146,BUS023,validate,27,23.4,Proposed
-ACT0147,BUS019,document,3,13.4,Complete
-ACT0148,BUS028,prioritize,32,3.1,Complete
-ACT0149,BUS002,monitor,2,17.5,In Review
-ACT0150,BUS009,monitor,6,21.6,Complete
-ACT0151,BUS020,automate,17,22.3,In Review
-ACT0152,BUS012,prioritize,10,12.7,In Review
-ACT0153,BUS032,escalate,25,5.0,Ready
-ACT0154,BUS029,automate,3,9.9,Ready
-ACT0155,BUS032,document,15,8.6,Ready
-ACT0156,BUS021,escalate,20,15.0,Proposed
-ACT0157,BUS023,monitor,9,6.4,Proposed
-ACT0158,BUS029,monitor,20,17.9,Ready
-ACT0159,BUS017,validate,15,18.0,Proposed
-ACT0160,BUS035,automate,7,5.9,In Review
-ACT0161,BUS027,prioritize,3,15.0,In Review
-ACT0162,BUS006,escalate,21,19.6,Ready
-ACT0163,BUS030,escalate,10,8.3,In Review
-ACT0164,BUS006,prioritize,9,20.1,Ready
-ACT0165,BUS020,prioritize,15,14.9,Complete
-ACT0166,BUS009,monitor,23,15.7,In Review
-ACT0167,BUS009,validate,23,17.5,Proposed
-ACT0168,BUS011,prioritize,30,16.8,In Review
-ACT0169,BUS034,document,40,8.2,Ready
-ACT0170,BUS011,validate,20,13.7,Ready
-ACT0171,BUS026,monitor,28,18.2,Proposed
-ACT0172,BUS025,prioritize,33,6.3,Complete
-ACT0173,BUS016,document,30,12.2,Ready
-ACT0174,BUS010,monitor,27,8.1,Ready
-ACT0175,BUS020,validate,9,4.9,Ready
-ACT0176,BUS035,validate,44,17.6,Ready
-ACT0177,BUS026,prioritize,28,17.8,In Review
-ACT0178,BUS009,prioritize,7,19.2,Ready
-ACT0179,BUS011,validate,35,12.0,In Review
-ACT0180,BUS028,prioritize,11,10.2,In Review
-ACT0181,BUS012,escalate,6,13.6,In Review
-ACT0182,BUS029,automate,39,16.6,Ready
-ACT0183,BUS008,prioritize,35,7.2,In Review
-ACT0184,BUS003,automate,7,22.6,Ready
-ACT0185,BUS002,monitor,39,13.8,In Review
-ACT0186,BUS007,validate,19,17.8,Complete
-ACT0187,BUS025,escalate,36,4.2,Ready
-ACT0188,BUS022,document,38,14.4,Ready
-ACT0189,BUS014,monitor,26,7.5,Ready
-ACT0190,BUS035,document,3,22.3,Complete
-ACT0191,BUS006,prioritize,20,20.5,Complete
-ACT0192,BUS007,escalate,32,10.5,Proposed
-ACT0193,BUS030,validate,29,17.8,Complete
-ACT0194,BUS034,validate,25,17.4,In Review
-ACT0195,BUS028,prioritize,39,16.9,Proposed
-ACT0196,BUS006,prioritize,14,16.9,Proposed
-ACT0197,BUS003,prioritize,16,5.3,Ready
-ACT0198,BUS032,prioritize,12,12.8,Ready
-ACT0199,BUS005,monitor,41,3.8,Complete
-ACT0200,BUS021,prioritize,43,19.6,Ready
-ACT0201,BUS013,validate,4,10.2,Complete
-ACT0202,BUS028,automate,17,20.6,Complete
-ACT0203,BUS024,validate,23,23.6,In Review
-ACT0204,BUS020,validate,28,8.1,Complete
-ACT0205,BUS017,document,33,15.6,Complete
-ACT0206,BUS025,escalate,10,15.2,Ready
-ACT0207,BUS005,prioritize,37,5.7,Ready
-ACT0208,BUS020,automate,26,17.5,Ready
-ACT0209,BUS005,escalate,44,4.3,Ready
-ACT0210,BUS003,escalate,42,21.7,Proposed
-ACT0211,BUS035,escalate,10,6.3,Proposed
-ACT0212,BUS006,prioritize,29,9.1,Ready
-ACT0213,BUS001,escalate,14,8.5,Proposed
-ACT0214,BUS020,automate,7,2.6,Proposed
-ACT0215,BUS036,prioritize,17,7.0,Ready
-ACT0216,BUS029,escalate,28,10.3,In Review
-ACT0217,BUS004,validate,27,22.2,Complete
-ACT0218,BUS006,automate,5,11.2,In Review
-ACT0219,BUS025,prioritize,21,12.4,Ready
-ACT0220,BUS007,escalate,9,19.2,In Review
+ACT0001,BUS002,escalate,12,19.8,Proposed
+ACT0002,BUS024,automate,44,20.9,In Review
+ACT0003,BUS035,automate,36,15.1,Proposed
+ACT0004,BUS011,validate,5,15.3,Ready
+ACT0005,BUS033,escalate,12,11.1,In Review
+ACT0006,BUS028,prioritize,20,15.2,Ready
+ACT0007,BUS028,validate,7,5.3,Ready
+ACT0008,BUS014,prioritize,21,7.8,Ready
+ACT0009,BUS036,monitor,27,15.0,Proposed
+ACT0010,BUS020,validate,19,15.3,Ready
+ACT0011,BUS016,escalate,4,15.8,Proposed
+ACT0012,BUS034,prioritize,39,20.0,Proposed
+ACT0013,BUS013,validate,15,9.3,Ready
+ACT0014,BUS016,monitor,40,23.2,Ready
+ACT0015,BUS004,monitor,41,7.9,Ready
+ACT0016,BUS035,monitor,32,22.6,Ready
+ACT0017,BUS006,prioritize,42,11.1,In Review
+ACT0018,BUS032,document,2,2.2,Complete
+ACT0019,BUS030,monitor,29,13.1,Complete
+ACT0020,BUS001,prioritize,4,21.4,Proposed
+ACT0021,BUS029,automate,26,15.8,Proposed
+ACT0022,BUS026,validate,12,16.6,Ready
+ACT0023,BUS034,monitor,15,19.6,In Review
+ACT0024,BUS029,document,27,17.6,In Review
+ACT0025,BUS029,automate,41,13.8,In Review
+ACT0026,BUS009,document,32,16.9,Proposed
+ACT0027,BUS030,monitor,16,6.3,In Review
+ACT0028,BUS027,document,31,15.5,Ready
+ACT0029,BUS024,escalate,5,14.2,In Review
+ACT0030,BUS035,prioritize,4,13.7,Complete
+ACT0031,BUS019,validate,7,22.4,Ready
+ACT0032,BUS022,escalate,5,13.1,Complete
+ACT0033,BUS001,escalate,44,13.2,Ready
+ACT0034,BUS034,prioritize,29,13.1,In Review
+ACT0035,BUS003,prioritize,11,21.5,Proposed
+ACT0036,BUS002,validate,14,7.9,In Review
+ACT0037,BUS003,escalate,19,21.7,Complete
+ACT0038,BUS019,automate,23,6.6,Complete
+ACT0039,BUS027,prioritize,17,20.2,Complete
+ACT0040,BUS007,prioritize,5,8.8,Proposed
+ACT0041,BUS030,prioritize,12,13.7,In Review
+ACT0042,BUS033,validate,40,13.9,Complete
+ACT0043,BUS018,prioritize,23,14.0,Complete
+ACT0044,BUS029,monitor,44,8.2,Ready
+ACT0045,BUS020,validate,20,9.4,In Review
+ACT0046,BUS025,document,25,22.4,In Review
+ACT0047,BUS017,monitor,14,13.0,Ready
+ACT0048,BUS002,escalate,15,4.9,In Review
+ACT0049,BUS001,automate,31,10.0,Complete
+ACT0050,BUS014,automate,39,6.4,Complete
+ACT0051,BUS006,monitor,15,13.6,Proposed
+ACT0052,BUS017,prioritize,34,21.3,Ready
+ACT0053,BUS001,monitor,40,11.2,In Review
+ACT0054,BUS024,monitor,37,15.5,Proposed
+ACT0055,BUS026,monitor,36,16.8,Complete
+ACT0056,BUS015,monitor,22,18.0,Ready
+ACT0057,BUS027,prioritize,32,19.7,Proposed
+ACT0058,BUS028,monitor,7,18.3,Proposed
+ACT0059,BUS011,automate,9,7.9,Proposed
+ACT0060,BUS006,escalate,35,11.9,In Review
+ACT0061,BUS010,automate,43,3.3,Proposed
+ACT0062,BUS034,monitor,3,8.4,Proposed
+ACT0063,BUS027,validate,6,18.8,Proposed
+ACT0064,BUS006,monitor,12,5.1,In Review
+ACT0065,BUS010,automate,44,18.2,Ready
+ACT0066,BUS025,prioritize,38,4.1,Complete
+ACT0067,BUS030,prioritize,19,2.3,Complete
+ACT0068,BUS021,validate,42,18.7,Complete
+ACT0069,BUS018,escalate,17,15.1,Ready
+ACT0070,BUS013,monitor,41,19.5,In Review
+ACT0071,BUS026,monitor,29,22.0,Complete
+ACT0072,BUS033,escalate,24,3.8,In Review
+ACT0073,BUS034,monitor,21,17.8,In Review
+ACT0074,BUS031,escalate,37,23.6,In Review
+ACT0075,BUS027,prioritize,10,16.4,In Review
+ACT0076,BUS006,automate,6,23.2,Complete
+ACT0077,BUS012,monitor,17,11.9,Complete
+ACT0078,BUS014,automate,39,20.0,Proposed
+ACT0079,BUS012,prioritize,26,3.0,In Review
+ACT0080,BUS002,automate,32,3.7,Ready
+ACT0081,BUS024,validate,43,5.7,In Review
+ACT0082,BUS009,validate,8,10.2,Complete
+ACT0083,BUS022,document,33,14.2,Complete
+ACT0084,BUS005,escalate,34,11.7,In Review
+ACT0085,BUS002,document,34,8.8,Proposed
+ACT0086,BUS020,validate,41,7.5,Ready
+ACT0087,BUS013,document,11,3.4,Complete
+ACT0088,BUS001,document,42,12.6,Proposed
+ACT0089,BUS021,automate,42,3.9,Ready
+ACT0090,BUS002,validate,5,6.6,Proposed
+ACT0091,BUS014,monitor,35,13.6,In Review
+ACT0092,BUS029,validate,30,11.5,In Review
+ACT0093,BUS013,monitor,26,21.7,In Review
+ACT0094,BUS025,escalate,22,20.4,Ready
+ACT0095,BUS028,validate,9,2.4,Proposed
+ACT0096,BUS015,document,22,7.8,Ready
+ACT0097,BUS001,validate,24,9.3,Complete
+ACT0098,BUS003,prioritize,4,12.9,Complete
+ACT0099,BUS017,monitor,20,19.4,Complete
+ACT0100,BUS025,monitor,16,13.0,Proposed
+ACT0101,BUS001,escalate,18,8.0,In Review
+ACT0102,BUS022,prioritize,27,5.1,Proposed
+ACT0103,BUS028,monitor,19,11.0,Proposed
+ACT0104,BUS013,escalate,9,15.5,In Review
+ACT0105,BUS029,escalate,35,12.9,In Review
+ACT0106,BUS027,prioritize,33,16.5,Complete
+ACT0107,BUS015,document,20,3.1,Proposed
+ACT0108,BUS036,document,39,19.6,Complete
+ACT0109,BUS012,monitor,33,18.5,Complete
+ACT0110,BUS015,automate,29,20.6,Proposed
+ACT0111,BUS029,escalate,40,13.4,In Review
+ACT0112,BUS029,prioritize,40,10.3,Ready
+ACT0113,BUS036,escalate,34,8.8,Proposed
+ACT0114,BUS024,document,43,7.4,Ready
+ACT0115,BUS012,prioritize,23,15.3,Proposed
+ACT0116,BUS030,prioritize,34,5.1,Proposed
+ACT0117,BUS019,validate,12,9.0,Proposed
+ACT0118,BUS009,automate,35,9.4,In Review
+ACT0119,BUS036,escalate,25,19.6,Ready
+ACT0120,BUS001,monitor,13,8.4,Proposed
+ACT0121,BUS023,validate,6,15.4,Ready
+ACT0122,BUS026,automate,3,22.2,In Review
+ACT0123,BUS013,document,9,13.7,Complete
+ACT0124,BUS032,escalate,26,21.9,Ready
+ACT0125,BUS021,document,23,16.5,Proposed
+ACT0126,BUS031,automate,36,15.3,In Review
+ACT0127,BUS033,document,15,10.0,Complete
+ACT0128,BUS036,prioritize,42,2.3,Proposed
+ACT0129,BUS009,validate,31,22.1,In Review
+ACT0130,BUS028,automate,30,19.2,Ready
+ACT0131,BUS023,automate,39,22.5,Proposed
+ACT0132,BUS024,escalate,43,18.1,Ready
+ACT0133,BUS018,document,35,17.9,Proposed
+ACT0134,BUS010,prioritize,28,12.7,Ready
+ACT0135,BUS023,validate,32,12.4,Complete
+ACT0136,BUS002,prioritize,30,2.4,In Review
+ACT0137,BUS006,prioritize,8,12.7,Complete
+ACT0138,BUS033,validate,27,24.0,Proposed
+ACT0139,BUS017,automate,19,7.2,Ready
+ACT0140,BUS009,document,32,3.0,Ready
+ACT0141,BUS027,validate,32,20.7,In Review
+ACT0142,BUS027,escalate,18,5.8,Complete
+ACT0143,BUS034,monitor,29,5.5,Ready
+ACT0144,BUS012,escalate,34,7.2,In Review
+ACT0145,BUS019,validate,35,2.4,In Review
+ACT0146,BUS008,prioritize,26,18.1,In Review
+ACT0147,BUS032,escalate,26,14.7,Ready
+ACT0148,BUS032,escalate,25,10.5,Complete
+ACT0149,BUS034,escalate,20,12.9,Complete
+ACT0150,BUS014,prioritize,41,3.8,In Review
+ACT0151,BUS012,prioritize,24,20.8,Complete
+ACT0152,BUS023,prioritize,4,14.3,Proposed
+ACT0153,BUS018,escalate,40,21.3,Proposed
+ACT0154,BUS009,automate,44,10.7,Complete
+ACT0155,BUS015,monitor,12,6.7,Complete
+ACT0156,BUS025,document,18,14.0,In Review
+ACT0157,BUS001,document,42,12.2,Ready
+ACT0158,BUS007,automate,7,23.7,In Review
+ACT0159,BUS022,validate,33,4.6,Complete
+ACT0160,BUS033,monitor,32,5.0,Complete
+ACT0161,BUS024,prioritize,21,20.8,Proposed
+ACT0162,BUS028,prioritize,8,6.9,In Review
+ACT0163,BUS010,escalate,31,2.6,In Review
+ACT0164,BUS011,document,22,13.4,Ready
+ACT0165,BUS026,automate,4,18.2,In Review
+ACT0166,BUS001,validate,20,13.3,In Review
+ACT0167,BUS018,validate,19,10.6,In Review
+ACT0168,BUS014,automate,7,12.7,Proposed
+ACT0169,BUS033,document,31,14.3,Ready
+ACT0170,BUS018,escalate,40,5.1,Ready
+ACT0171,BUS027,validate,15,4.0,Complete
+ACT0172,BUS035,prioritize,24,8.5,Complete
+ACT0173,BUS004,prioritize,6,20.9,Complete
+ACT0174,BUS017,document,17,22.1,Proposed
+ACT0175,BUS001,validate,16,20.9,Complete
+ACT0176,BUS001,document,3,11.1,Proposed
+ACT0177,BUS021,prioritize,31,9.0,Complete
+ACT0178,BUS031,automate,8,23.1,Complete
+ACT0179,BUS005,validate,22,7.9,Proposed
+ACT0180,BUS003,document,4,11.1,Complete
+ACT0181,BUS030,document,27,21.8,Ready
+ACT0182,BUS005,document,9,5.3,In Review
+ACT0183,BUS024,monitor,25,9.4,Complete
+ACT0184,BUS028,validate,19,18.7,Complete
+ACT0185,BUS032,automate,25,16.2,Ready
+ACT0186,BUS036,document,24,21.4,Proposed
+ACT0187,BUS020,prioritize,41,21.9,Ready
+ACT0188,BUS015,escalate,31,9.8,Complete
+ACT0189,BUS010,document,35,22.5,Ready
+ACT0190,BUS026,automate,17,9.0,Complete
+ACT0191,BUS012,prioritize,38,7.2,Proposed
+ACT0192,BUS013,prioritize,32,22.5,In Review
+ACT0193,BUS021,validate,25,8.5,Proposed
+ACT0194,BUS018,automate,42,8.4,Ready
+ACT0195,BUS023,document,17,14.7,Ready
+ACT0196,BUS035,validate,27,18.9,Complete
+ACT0197,BUS013,document,30,5.0,Proposed
+ACT0198,BUS004,prioritize,31,10.2,Complete
+ACT0199,BUS008,validate,44,15.0,Complete
+ACT0200,BUS014,document,4,8.2,Proposed
+ACT0201,BUS006,automate,44,21.2,Proposed
+ACT0202,BUS020,monitor,33,22.3,Complete
+ACT0203,BUS034,automate,12,21.7,Ready
+ACT0204,BUS006,automate,42,12.3,In Review
+ACT0205,BUS017,prioritize,9,11.1,Proposed
+ACT0206,BUS031,document,28,4.9,In Review
+ACT0207,BUS010,automate,33,5.2,Ready
+ACT0208,BUS015,prioritize,16,8.0,Complete
+ACT0209,BUS005,prioritize,38,23.5,Proposed
+ACT0210,BUS035,automate,40,7.7,In Review
+ACT0211,BUS009,monitor,6,10.0,Proposed
+ACT0212,BUS028,automate,18,8.2,Proposed
+ACT0213,BUS023,automate,3,15.2,Proposed
+ACT0214,BUS014,document,23,16.5,In Review
+ACT0215,BUS030,validate,33,12.9,Ready
+ACT0216,BUS008,automate,32,12.0,Ready
+ACT0217,BUS029,escalate,21,22.8,In Review
+ACT0218,BUS008,automate,28,8.9,Proposed
+ACT0219,BUS022,prioritize,6,9.3,Ready
+ACT0220,BUS014,prioritize,29,16.7,In Review
